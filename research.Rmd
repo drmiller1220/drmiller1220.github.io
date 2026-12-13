@@ -10,11 +10,11 @@ output:
 &nbsp;  
 
 ### Journal Articles
-[Boston, Joshua, Anna Gunderson, David R. Miller, and Kirsten Widner.  Forthcoming.  "The Prosecutor Paradox: Understanding the Public's Low Knowledge About Chief Local Prosecutors."  *Journal of Law and Courts*.](files/prosecutorparadox.pdf)
-
-[Miller, David R. and Daniel M. Butler.  Forthcoming.  "Limits on Terms, Limits on Control: The Effect of Chief Executive Term Limits on Bureaucratic Responsiveness." *Policy Studies Journal*.](files/TermLimitsDeference.pdf)
+[Boston, Joshua, Anna Gunderson, David R. Miller, and Kirsten Widner.  2026.  "The Prosecutor Paradox: Understanding the Public's Low Knowledge About Chief Local Prosecutors."  *Journal of Law and Courts*, 14(2): 325-346.](files/prosecutorparadox.pdf)
 
 [Heersink, Boris and David R. Miller.  2026  "Beaches or Boarding?: Shark Attacks, Tourism, and the 1916 Presidential Election."  *American Politics Research*, 54(4): 444-450.](files/Beaches or Boarding.pdf)
+
+[Miller, David R. and Daniel M. Butler.  2026.  "Limits on Terms, Limits on Control: The Effect of Chief Executive Term Limits on Bureaucratic Responsiveness." *Policy Studies Journal*, 54(4): e70122.](files/TermLimitsDeference.pdf)
 
 [Egerod, Benjamin C.K., Hans J.G. Hassell, Josh McCrain, and David R. Miller. 2025.  "Lobbying Against Discrimination: Racial and Gender Discrimination in Lobbyist Hiring Decisions. *Legislative Studies Quarterly*, 50(3): e12490](files/Lobbyist_Discrimination.pdf)
 
@@ -78,6 +78,8 @@ Widner, Kirsten, David R. Miller, Anna Gunderson, Joshua Boston. "Separating Pro
 <!-- ### Works in Progress -->
 
 ### Public Scholarship
+
+["Democrats: Don't fear the veto."  *The Hill*, November 24, 2026.](https://thehill.com/opinion/congress-blog/politics/6238065-democrats-trump-veto-strategy/)
 
 ["A veil of secrecy is hiding Trump’s White House visitors."  *The Hill*, June 5, 2025.](https://thehill.com/opinion/white-house/5332498-the-veil-of-secrecy-hiding-trumps-white-house-visitors/)
 
